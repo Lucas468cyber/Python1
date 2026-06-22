@@ -1,0 +1,22 @@
+#Exercicio 01
+import math
+ 
+# Entrada do usuário
+a = float(input("Digite o primeiro número: "))
+b = float(input("Digite o segundo número: "))
+ 
+print(math.fmod(a, b))
+print(math.ceil(a))
+print(math.floor(b))
+ 
+#Exercicio 02
+informacoes = {
+}
+Nome_completo = input("Seu nome completo: ")
+Salario = float(input("Seu salário: "))
+Profissão = input("Sua profissão: ")
+ 
+informacoes["Nome"] = Nome_completo
+informacoes["Salario"] = Salario
+informacoes["Profissão"] = Profissão
+print(informacoes)

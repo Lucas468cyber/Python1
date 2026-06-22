@@ -1,0 +1,80 @@
+#Exercicio 1-Cálculo com resto e arredondamento
+import math
+
+# Entrada do usuário
+a = float(input("Digite o primeiro número: "))
+b = float(input("Digite o segundo número: "))
+
+print(math.fmod(a, b))
+print(math.ceil(a))
+print(math.floor(b))
+
+#Exercicio 2-Cadastro simples com dicionário
+informacoes = {
+}
+Nome_completo = input("Seu nome completo: ")
+Salario = float(input("Seu salário: "))
+Profissão = input("Sua profissão: ")
+
+informacoes["Nome"] = Nome_completo
+informacoes["Salario"] = Salario
+informacoes["Profissão"] = Profissão
+print(informacoes)
+
+print("Salario" in informacoes)
+print(informacoes.values())
+
+
+
+#Exercicio 3-Loop com contagem regressiva
+for n in range(10,0, -1):
+    if n == 7:
+        continue #pula o número 5
+
+    if n == 3:
+        break #para o loop quando chegar no 8
+
+    print(n)
+
+
+# Exercício 4 – Soma de lista com função
+
+
+def soma(lista):
+
+    total = 0
+
+    for numero in lista:
+        total += numero
+
+    return total
+
+numeros = [10, 20, 30]
+
+print("A soma da lista é:", soma(numeros))
+
+# Exercício 5 – Entrada validada com while
+
+
+senha_correta = "102030"
+
+
+senha = ""
+
+while senha != senha_correta:
+
+    senha = input("Digite a senha: ")
+
+    if senha != senha_correta:
+        print("Senha incorreta, tente novamente.")
+
+print("Seu acesso está liberado!")
+
+
+
+#Exercicio 6-Função com múltiplos tratamentos de erro
+try:
+    numero = int(input("Digite um número: "))
+    print(math.sqrt(numero))
+except:
+    print("Você digitou algo inválido!")
